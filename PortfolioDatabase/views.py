@@ -8,44 +8,46 @@ from django.http import HttpResponse
 
 #Create home view
 def home(request):
-    welcome = '<h1>WELCOME!</h1>'
-    welcome += "<h2>Hi, I'm Komlan.</h2>"
-    welcome += '<p>I am a Computer Science student interested in technology, programming, and IT.</p>'
-    welcome += '<p>Welcome to my portfolio website!</p>'
-    welcome += '<a href="/PortfolioDatabase/hobbies/">Hobbies</a> | <a href="/PortfolioDatabase/portfolio/">Portfolio</a> | <a href="/PortfolioDatabase/contact/">Contact</a>'
-    return HttpResponse(welcome)
+   return render(request, 'PortfolioDatabase/home.html')
 
 
 #Create Hobbies view
 def hobbies(request):
     item_list = Hobby.objects.all()
+    context = {
+        'item_list': item_list,
+    }
 
-    output = '<h1>HOBBIES</h1><hr>'
-    for hobby in item_list:
-        output += '<h3>' + hobby.name + '</h3>'
-        output += '<p>' + hobby.description + '</p>'
-
-    output += '<a href="/PortfolioDatabase/">Back to Home</a>'
-    return HttpResponse(output)
+    return render(request, 'PortfolioDatabase/hobbies.html', context)
 
 
 #Create Portfolio view
 def portfolio(request):
     item_list = Portfolio.objects.all()
+    context = {
+        'item_list': item_list
+    }
 
-    output = '<h1>MY PORTFOLIO</h1><hr>'
-    for project in item_list:
-        output += '<h3>' + project.name + '</h3>'
-        output += '<p>' + project.description + '</p>'
-
-    output += '<a href="/PortfolioDatabase/">Back to Home</a>'
-    return HttpResponse(output)
+    return render(request, 'PortfolioDatabase/portfolio.html', context)
 
 
 #Create Contact view
 def contact(request):
-    output = '<h1>CONTACT</h1><hr>'
-    output += '<p><strong>Student Email:</strong></p>'
-    output += '<p>komlanassogba@mail.weber.edu</p>'
-    output += '<a href="/PortfolioDatabase/">Back to Home</a>'
-    return HttpResponse(output)
+    return render(request, 'PortfolioDatabase/contact.html')
+
+
+
+def hobbies_detail(request, item_id):
+    item = Hobby.objects.get(pk=item_id)
+    context = {
+        'item': item
+    }
+    return render(request, 'PortfolioDatabase/hobbies_detail.html', context)
+
+
+def portfolio_detail(request, item_id):
+    item = Portfolio.objects.get(pk=item_id)
+    context = {
+            'item': item
+        }
+    return render(request, 'PortfolioDatabase/portfolio_detail.html', context)

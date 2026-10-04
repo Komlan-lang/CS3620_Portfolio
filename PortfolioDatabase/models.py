@@ -8,7 +8,8 @@ class Hobby(models.Model):
 
 
     name = models.CharField(max_length=200)
-    description = models.CharField(max_length=1000)
+    description = models.TextField()
+    image = models.CharField(max_length=500, default="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS1DLndhpTUTqVLm9-x1sOttzKLk41ElqY_LM8GkEgKg&s=10")
 
 
 
@@ -20,7 +21,8 @@ class Portfolio(models.Model):
         return self.name
 
     name = models.CharField(max_length=200)
-    description = models.CharField(max_length=1000)
+    description = models.TextField()
+    image = models.CharField(max_length=500, default="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpcxDPxGQBFAd2NiKRZQfHEI0b3Dpi1FUqfrYHiGtVqw&s")
 
   
 

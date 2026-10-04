@@ -1,0 +1,28 @@
+{% extends "PortfolioDatabase/base.html" %}
+
+{% block body %}
+
+<div class="container detail-page">
+
+    <div class="row">
+
+        <div class="col-md-6">
+            <img class="img-fluid detail-image" src="{{ item.image }}" alt="{{ item.name }}">
+        </div>
+
+        <div class="col-md-6">
+            <h1>{{ item.name }}</h1>
+            <p class="detail-description">{{ item.description }}</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <a href="{% url 'PortfolioDatabase:hobbies' %}" class="btn btn-secondary back-button">
+        Back to Hobbies
+    </a>
+
+</div>
+
+{% endblock %}

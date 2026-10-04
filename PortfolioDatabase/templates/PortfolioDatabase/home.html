@@ -1,0 +1,21 @@
+{% extends "PortfolioDatabase/base.html" %}
+
+{% block body %}
+
+<div class="welcome">
+
+    <h1>WELCOME!</h1>
+
+    <h2>Hi, I'm Komlan.</h2>
+
+    <p>I am a Computer Science student interested in technology, programming, and IT.</p>
+
+    <p>Welcome to my portfolio website!</p>
+
+    <a href="{% url 'PortfolioDatabase:portfolio' %}" class="btn btn-primary">
+        View My Portfolio
+    </a>
+
+</div>
+
+{% endblock %}
