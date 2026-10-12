@@ -1,6 +1,6 @@
 ﻿# CS3620 Portfolio
 
-A personal portfolio website built with Django for CS3620. The pages pull their content from a database and display it through Django views.
+A personal portfolio website built with Python and Django for CS3620. The application uses Django views, templates, and database models to display portfolio projects and hobbies.
 
 ## About
 
@@ -8,32 +8,50 @@ Hi, I'm Komlan, a Computer Science student interested in technology, programming
 
 ## Pages
 
-| Page | URL | What it shows |
+| Page | URL | Description |
 |---|---|---|
-| Home | `/PortfolioDatabase/` | Welcome message and a short summary about me |
-| Hobbies | `/PortfolioDatabase/hobbies/` | Hobby names and descriptions from the database |
-| Portfolio | `/PortfolioDatabase/portfolio/` | Project names and descriptions from the database |
-| Contact | `/PortfolioDatabase/contact/` | Student email |
+| Home | `/PortfolioDatabase/` | Welcome message and introduction |
+| Hobbies | `/PortfolioDatabase/hobbies/` | Displays hobbies and descriptions from the database |
+| Portfolio | `/PortfolioDatabase/portfolio/` | Displays portfolio projects |
+| Contact | `/PortfolioDatabase/contact/` | Contact form for submitting a name, email, and message |
+| Login | `/login/` | Allows users to log in |
+
+## Features
+
+- View portfolio projects and hobbies.
+- Submit contact messages through a form.
+- Log in and log out.
+- Add, edit, and delete portfolio projects when logged in.
+- Restrict portfolio management actions to authenticated users.
 
 ## Database Models
 
-- **Hobby**: name and description
-- **Portfolio**: name and description
+- **Hobby:** Stores hobby names, descriptions, and images.
+- **Portfolio:** Stores project names, descriptions, and images.
+- **Contact:** Stores contact form submissions, including name, email, and message.
 
-Both models are registered in the Django admin, where the data is added and edited.
+The models are registered in Django admin for database management.
 
-## How to Run
-
-1. Install Django: `pip install django`
-2. Open a terminal in the folder that contains `manage.py`
-3. Start the server: `python manage.py runserver`
-4. Visit http://127.0.0.1:8000/PortfolioDatabase/
-
-## Tech Used
+## Technologies Used
 
 - Python
 - Django
 - SQLite
+- HTML
+- CSS
+- Bootstrap 5
+
+## How to Run
+
+1. Install Django: `python -m pip install django`
+2. Open a terminal in the folder containing `manage.py`.
+3. Apply database migrations: `python manage.py migrate`
+4. Start the development server: `python manage.py runserver`
+5. Visit [http://127.0.0.1:8000/PortfolioDatabase/](http://127.0.0.1:8000/PortfolioDatabase/)
+
+## GitHub Repository
+
+[CS3620_Portfolio](https://github.com/Komlan-lang/CS3620_Portfolio)
 
 ## Author
 
