@@ -1,6 +1,6 @@
 from django.db import models
 
-# Create your models here.
+# Create Hobby models here.
 class Hobby(models.Model):
 
     def __str__(self):
@@ -14,7 +14,7 @@ class Hobby(models.Model):
 
 
 
-# Create another models here.
+# Create Portfolio models here.
 class Portfolio(models.Model):
 
     def __str__(self):
@@ -26,3 +26,15 @@ class Portfolio(models.Model):
 
   
 
+# Create Contact models here.
+class Contact(models.Model):
+     name = models.CharField(max_length=200)
+     email = models.EmailField()
+     message = models.TextField()
+
+
+     def __str__(self):
+          return self.name
+
+
+     

@@ -12,4 +12,11 @@ urlpatterns = [
     path('portfolio/<int:item_id>/', views.portfolio_detail, name="portfolio_detail"),
     
     path('contact/', views.contact, name="contact"),
+
+     # Add a new portfolio 
+    path('add/', views.create_portfolio, name="create_portfolio"),
+
+    path('portfolio/<int:item_id>/edit/', views.edit_portfolio, name="edit_portfolio"),
+
+    path('portfolio/<int:item_id>/delete/', views.delete_portfolio, name="delete_portfolio"),
 ]

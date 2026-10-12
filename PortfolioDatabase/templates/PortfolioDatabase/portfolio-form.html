@@ -1,0 +1,18 @@
+
+{% extends "PortfolioDatabase/base.html" %}
+
+{% block body %}
+
+<div class="container mt-4">
+
+    <h1>Add a Portfolio Project</h1>
+    <hr>
+
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-primary">Save Project</button>
+        <a href="{% url 'PortfolioDatabase:portfolio' %}"class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
+{% endblock %}
