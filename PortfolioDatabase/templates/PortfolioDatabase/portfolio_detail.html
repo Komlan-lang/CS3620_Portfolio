@@ -1,27 +1,49 @@
+
 {% extends "PortfolioDatabase/base.html" %}
 
 {% block body %}
 
-<div class="container detail-page">
+<div class="container py-5">
 
-    <div class="row">
+    <div class="row align-items-center g-4">
 
         <div class="col-md-6">
-            <img class="img-fluid detail-image" src="{{ item.image }}" alt="{{ item.name }}">
+            <img class="img-fluid rounded shadow-sm"
+                 src="{{ item.image }}"
+                 alt="{{ item.name }}">
         </div>
 
         <div class="col-md-6">
-            <h1>{{ item.name }}</h1>
-            <p class="detail-description">{{ item.description }}</p>
+
+            <p class="text-primary fw-semibold text-uppercase">
+                Academic Project
+            </p>
+
+            <h1 class="fw-bold mb-3">
+                {{ item.name }}
+            </h1>
+
+            <p class="text-secondary mb-4">
+                {{ item.description }}
+            </p>
+
+            {% if item.github_url %}
+                <a href="{{ item.github_url }}"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-dark me-2 mb-2">
+                    View Source Code on GitHub
+                </a>
+            {% endif %}
+
+            <a href="{% url 'PortfolioDatabase:portfolio' %}"
+               class="btn btn-outline-secondary mb-2">
+                Back to Projects
+            </a>
+
         </div>
 
     </div>
-
-    <hr>
-
-    <a href="{% url 'PortfolioDatabase:portfolio' %}" class="btn btn-secondary back-button">
-        Back to Portfolio
-    </a>
 
 </div>
 

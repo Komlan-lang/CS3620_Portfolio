@@ -1,20 +1,73 @@
+
 {% extends "PortfolioDatabase/base.html" %}
 
 {% block body %}
 
-<div class="welcome">
+<div class="container py-5">
 
-    <h1>WELCOME!</h1>
+    <!-- Welcome Section -->
+    <div class="text-center py-5">
+        <p class="text-primary fw-semibold text-uppercase">
+            Welcome to My Personal Portfolio
+        </p>
 
-    <h2>Hi, I'm Komlan.</h2>
+        <h1 class="display-3 fw-bold mb-3">Hello, I'm Komlan!</h1>
 
-    <p>I am a Computer Science student interested in technology, programming, and IT.</p>
+        <h2 class="h3 text-secondary mb-4">
+            Computer Science Student
+        </h2>
 
-    <p>Welcome to my portfolio website!</p>
+        <p class="lead mb-3">
+            I am a Computer Science student interested in
+            software development, programming, and information technology.
+        </p>
 
-    <a href="{% url 'PortfolioDatabase:portfolio' %}" class="btn btn-primary">
-        View My Portfolio
-    </a>
+        <p class="text-secondary mb-4">
+            I enjoy learning new technologies, solving programming
+            challenges, and developing practical applications.
+            This website showcases my academic work, projects,
+            interests, and progress in Computer Science.
+        </p>
+
+        <div class="d-flex justify-content-center flex-wrap gap-3">
+            <a href="{% url 'PortfolioDatabase:portfolio' %}"
+               class="btn btn-primary btn-lg">
+                View My Projects
+            </a>
+
+            <a href="{% url 'PortfolioDatabase:contact' %}"
+               class="btn btn-outline-dark btn-lg">
+                Contact Me
+            </a>
+        </div>
+    </div>
+
+    <hr class="my-5">
+
+    <!-- About Me Section -->
+    <div class="row align-items-center py-4">
+        <div class="col-lg-8 mx-auto">
+            <h2 class="fw-bold text-center mb-4">About Me</h2>
+
+            <p class="text-secondary">
+                I am currently studying Computer Science and building
+                my knowledge in programming, software development,
+                and information technology.
+            </p>
+
+            <p class="text-secondary">
+                Through my coursework and personal projects, I am
+                developing practical skills, learning to solve
+                technical problems, and gaining experience with
+                different programming tools and technologies.
+            </p>
+
+            <p class="text-secondary">
+                My goal is to continue growing as a computer science
+                professional and apply what I learn to real-world projects.
+            </p>
+        </div>
+    </div>
 
 </div>
 
