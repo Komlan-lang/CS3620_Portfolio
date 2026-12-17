@@ -14,7 +14,6 @@ Hi, I'm Komlan, a Computer Science student interested in technology, programming
 | Hobbies | `/PortfolioDatabase/hobbies/` | Displays hobbies and descriptions from the database |
 | Portfolio | `/PortfolioDatabase/portfolio/` | Displays portfolio projects |
 | Contact | `/PortfolioDatabase/contact/` | Contact form for submitting a name, email, and message |
-| Login | `/login/` | Allows users to log in |
 
 ## Features
 
